@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient</title>
+    <style>
+        div{
+            width: 300px;
+            height: 300px;
+            margin: 30px;
+            float: left;
+        }
+    </style>
+</head>
+<body style="background-color: #fff;">
+
+    <p style="background: linear-gradient( to left, red,orange,yellow,green,blue,violet,indigo); font-size: 1in;">Ми вивчаємо градієнти</p>
+    <p style="background: linear-gradient(red,orange,yellow,green,blue,violet,indigo); font-size: 1in;">Ми вивчаємо градієнти</p>
+    <div style="background: linear-gradient(#ff0,#00ff);"></div>
+    <div style="background: linear-gradient( to left,#ff0,#00ff);"></div>
+    <div style="background: linear-gradient(45deg,#ff0,#00ff);"></div>
+    <div style="background: linear-gradient(225deg,#ff0,#00ff);"></div>
+    <div style="background: linear-gradient(225deg,#ff0 50%,#00ff 80%);"></div>
+    <div style="background: linear-gradient(225deg,#ff0 50%,#00ff 50%);"></div>
+    <div style="background: linear-gradient(0deg,#ff0 0% 50%,#00ff 50% 100%);"></div>
+    <div style="background: linear-gradient(180deg,red 25%,darkblue 25% 50%,#ff0 50% 75%,darkgreen 75%); width: 450px;"></div>
+    <div style="background: radial-gradient(#ff0,#00ff);"></div>
+    <div style="background: radial-gradient(#ff0 30%,#00ff);"></div>
+    <div style="background: radial-gradient(#ff0 30%,#00ff 80%);border-radius: 10%;"></div>
+    <div style="background: radial-gradient(circle at 25% 25%,#ff0 30%,#00ff 80%);border-radius: 50%;"></div>
+    <div style="background: radial-gradient(circle at 75% 75%,#ff0 30%,#00ff 80%);border-radius: 25%;"></div>
+    <div style="background: radial-gradient(circle at 50% 100%,#ff0 30%,#00ff 80%);"></div>
+    <div style="background: conic-gradient(#ff0,#00ff);"></div>
+    <div style="background: conic-gradient(#ff0,#00ff,green,orange,lime,olive);"></div>
+    <div style="background: conic-gradient(from 45deg,#ff0,#00ff,green,orange,lime,olive);"></div>
+    <div style="background: conic-gradient(at 75% 25%,#ff0,#00ff,green,orange,lime,olive);"></div>
+    <div style="background: conic-gradient(from 45deg at 75% 25%,#ff0,#00ff,green,orange,lime,olive);"></div>
+    <div style="background: conic-gradient(red 25%,darkblue 25% 50%,#ff0 50% 75%,darkgreen 75%);"></div>
+
+    <div style="background: repeating-linear-gradient(#ff0 20%,#00ff 30%);"></div>
+    <div style="background: repeating-linear-gradient(45deg,#ff0 20%,#00ff 30%);"></div>
+    <div style="background: repeating-linear-gradient(45deg,#ff0 0% 10%,#00ff 10% 20%);"></div>
+    <div style="background: repeating-linear-gradient(45deg,#ff0 0% 5%,#00ff 5% 15%);"></div>
+    <div style="background: repeating-radial-gradient(#ff0 0% 5%,#00ff 5% 15%);"></div>
+    <div style="background: repeating-conic-gradient(red 0% 15%,darkblue 15% 30%,#ff0 30% 45%,darkgreen 45% 60%);"></div>
+    <div style="background: repeating-conic-gradient(red 0% 5%,darkblue 5% 10%,#ff0 10% 15%,darkgreen 15% 20%);border-radius: 50%;"></div>
+    <div style="background: repeating-conic-gradient(red  5%,darkblue  10%,#ff0  15%,darkgreen  20%);border-radius: 50%;"></div>
+    <div style="background:
+    repeating-conic-gradient(
+      from 0deg at 80% 50%,
+      #5691f580 0% 8.25%,
+      #b338ff80 8.25% 16.5%,
+      #f8305880 16.5% 25%
+    ),
+    repeating-conic-gradient(
+      from 15deg at 50% 50%,
+      #e856f580 0% 8.25%,
+      #ff384c80 8.25% 16.5%,
+      #e7f83080 16.5% 25%
+    ),
+    repeating-conic-gradient(
+      from 0deg at 20% 50%,
+      #f58356ff 0% 8.25%,
+      #caff38ff 8.25% 16.5%,
+      #30f88aff 16.5% 25%
+    );"></div>
+
+<div style="background-image: linear-gradient(135deg, #0E0220 0%, #000000 6px, #E40475 24.8%, #0E0220 35%, #48E0E4 56.3%, #48E0E4 62.4%, #FF00C8 72.9%, #000000DB 78.5%, #48E0E4 100%);
+"></div>
+<div style="background-image: linear-gradient(-225deg, #2CD8D5 0%, #C5C1FF 56%, #FFBAC3 100%);"></div>
+<div style="background-color: #0000FF;
+background-image: linear-gradient(170deg, #000000 25%, #ffffff 43%), linear-gradient(109deg, #000000 65%, #ffffff 67%), linear-gradient(124deg, #000000 24%, #ffffff 34%), linear-gradient(154deg, #000000 15%, #ffffff 20%), linear-gradient(71deg, #000000 98%, #ffffff 99%), linear-gradient(126deg, #000000 57%, #ffffff 62%), linear-gradient(36deg, #000000 55%, #ffffff 69%), linear-gradient(163deg, #000000 75%, #ffffff 95%), linear-gradient(154deg, #000000 61%, #ffffff 67%), linear-gradient(111deg, #000000 41%, #ffffff 57%), linear-gradient(39deg, #000000 29%, #ffffff 49%), linear-gradient(34deg, #000000 36%, #ffffff 42%), linear-gradient(150deg, #000000 87%, #ffffff 96%), linear-gradient(174deg, #000000 48%, #ffffff 53%), linear-gradient(56deg, #000000 27%, #ffffff 47%), linear-gradient(105deg, #000000 74%, #ffffff 84%), linear-gradient(119deg, #000000 57%, #ffffff 63%), linear-gradient(129deg, #000000 12%, #ffffff 17%), linear-gradient(89deg, #000000 87%, #ffffff 105%), linear-gradient(103deg, #000000 34%, #ffffff 41%), linear-gradient(161deg, #000000 27%, #ffffff 42%), linear-gradient(45deg, #000000 99%, #ffffff 104%), linear-gradient(148deg, #000000 57%, #ffffff 63%), linear-gradient(132deg, #000000 70%, #ffffff 76%), linear-gradient(165deg, #000000 68%, #ffffff 88%), linear-gradient(108deg, #000000 45%, #ffffff 52%), linear-gradient(88deg, #000000 14%, #ffffff 18%), linear-gradient(99deg, #000000 44%, #ffffff 53%), linear-gradient(87deg, #000000 82%, #ffffff 91%), linear-gradient(41deg, #000000 37%, #ffffff 46%), linear-gradient(90deg, #000000 50%, #ffffff 62%), linear-gradient(109deg, #000000 48%, #ffffff 58%), linear-gradient(58deg, #000000 25%, #ffffff 41%), linear-gradient(45deg, #000000 39%, #ffffff 56%), linear-gradient(155deg, #000000 89%, #ffffff 91%), linear-gradient(98deg, #000000 51%, #ffffff 69%);
+background-blend-mode: difference;
+"></div>
+<div style="background:
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 50px,
+      rgb(255, 153, 0) 50px,
+      rgba(16, 202, 131, 0.25) 56px,
+      transparent 56px,
+      transparent 63px,
+      rgba(92, 219, 8, 0.25) 63px,
+      rgba(12, 230, 146, 0.25) 69px,
+      transparent 69px,
+      transparent 116px,
+      rgba(172, 5, 238, 0.979) 116px,
+      rgba(185, 156, 39, 0.801) 166px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 50px,
+      rgba(255, 0, 128, 0.753) 50px,
+      rgba(255, 128, 0, 0.767) 56px,
+      transparent 56px,
+      transparent 63px,
+      rgba(218, 116, 14, 0.664) 63px,
+      rgba(235, 55, 190, 0.25) 69px,
+      transparent 69px,
+      transparent 116px,
+      rgb(255 206 0 / 25%) 116px,
+      rgba(40, 196, 2, 0.25) 166px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 5px,
+      rgba(194, 37, 5, 0.25) 5px,
+      rgba(224, 5, 5, 0.25) 10px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 5px,
+      rgba(252, 42, 0, 0.25) 5px,
+      rgb(79, 0, 226) 10px
+    );
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 50px,
+      rgb(0, 255, 55) 50px 56px,
+      transparent 56px 63px,
+      rgb(255, 0, 0) 63px 69px,
+      transparent 69px 116px,
+      rgb(255, 204, 0) 116px 166px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 50px,
+      rgb(255, 128, 0) 50px 56px,
+      transparent 56px 63px,
+      rgb(255, 255, 255) 63px 69px,
+      transparent 69px 116px,
+      rgb(0, 0, 0) 116px 166px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0 5px,
+      rgba(0, 255, 21, 0.671) 5px 10px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      transparent 0 5px,
+      rgba(235, 44, 6, 0.801) 5px 10px
+    );"></div>
+</body>
+</html>

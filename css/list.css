@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Caveat:wght@400..700&family=Comforter+Brush&family=Ponomar&display=swap');
+body{
+    background-color: chocolate;
+}
+p{
+font-family: "Comforter Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  background-color: red;
+  color: #000;
+  text-align: center;
+}
+ul,ol,dl{
+    font-size: 30px;
+    color: blue;
+    font-weight: 300;
+}
+.l1 li::marker{
+    color: orange;
+    font-size: 1.2em;
+}
+.l2 li{
+    padding-left: 10px;
+}
+ol{
+    margin-left: 120px;
+}
+@counter-style circled-alpha {
+  system: fixed;
+  symbols: Ⓐ Ⓑ Ⓒ Ⓓ Ⓔ Ⓕ Ⓖ Ⓗ Ⓘ Ⓙ Ⓚ Ⓛ Ⓜ Ⓝ Ⓞ Ⓟ Ⓠ Ⓡ Ⓢ Ⓣ Ⓤ Ⓥ Ⓦ Ⓧ Ⓨ Ⓩ;
+  suffix: " ";
+}
+.l3{
+    list-style: circled-alpha;
+}
+@counter-style markers {
+  system: cyclic;
+  symbols: 🦅 🦡 🦃 🦢;
+  suffix: " ";
+}
+.l4{
+    list-style: markers; 
+}

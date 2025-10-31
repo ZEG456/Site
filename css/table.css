@@ -1,0 +1,47 @@
+body{
+    background-color: lightgrey ;
+}
+p{
+    font-size: 50px;
+    color: black;
+    background-color: brown;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
+table{
+    border: 5px double red;
+    width: 60%;
+    font-size: 30px;
+}
+th,td{
+    border: 2px solid orange;
+    width: 25%;
+    height: 2cm;
+}
+tr:hover{
+    background-color: gray;
+}
+td:hover{
+    background-image: url(https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyaXZtdnZrcHlxN3Y2ZDBmNWphNmU4bGllazBseTVrengyZ250YmpmbCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JoVV55m3KZHdxlpFZ6/200.gif);
+    text-align: center;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    font-size: 1.2em;
+}
+tr:nth-child(odd){
+    background-color: lightseagreen;
+}
+tr:nth-child(even){
+    background-color: #f1ee30;
+}
+.es{
+    text-align: right;
+    vertical-align: bottom;
+    border: red dashed;
+}
+caption{
+    font-size: 36px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, darkblue 40%, purple 60% );
+}
